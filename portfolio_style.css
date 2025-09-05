@@ -1,0 +1,93 @@
+html {
+    font-size: 24px; /* smaller base size for responsiveness */
+}
+
+* {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10%;
+    background-color: #E2DFD2;
+}
+
+/* Buttons */
+button {
+    border: none;
+    transition: ease-in-out 0.3s;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(3px);
+}
+
+/* Layout */
+.portfolio-body {
+    display: flex;
+    justify-content: center;
+}
+
+.portfolio-heading {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap; /* allows wrapping if screen gets smaller */
+}
+
+/* Profile picture */
+.profile img {
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    max-width: 250px;
+    height: auto;
+}
+
+/* Info */
+.information {
+    max-width: 400px;
+}
+
+.button {
+    margin-top: 20px;
+}
+
+.proceed-btn {
+    padding: 12px 20px;
+    background-color: #0096FF;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 📱 Responsive Fix */
+@media (max-width: 768px) {
+    .portfolio-heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .information {
+        margin-top: 20px;
+    }
+}
+
+.template {
+    display: flex;
+    justify-content: center;
+}
+
+.previous-btn {
+    padding: 12px 20px;
+    background-color: #0096FF;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
